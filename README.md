@@ -7,4 +7,4 @@ toki mu a! ni li poki pi sitelen lili mi. mi pali e sitelen lili la, sitelen li 
 sina ken kepeken sitelen lili ali pi poki ni. taso, sona li lon la (sona li lipu txt, li lon anpa pi lipu ni), o sona e lon sona. sina kepeken sitelen la, o jo e nimi mi en lon nimi pi lon sitelen.
 o kama pona! ^_^
 # ico blacklist & reasons / sona pi sitelen lon
-none yet lol / lon ana ms
+- none yet lol / lon ana ms
